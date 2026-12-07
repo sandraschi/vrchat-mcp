@@ -24,3 +24,7 @@ build/
 *.bak.*
 reports/
 
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
